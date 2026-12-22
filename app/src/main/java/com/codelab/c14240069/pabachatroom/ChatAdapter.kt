@@ -9,7 +9,7 @@ import com.codelab.c14240069.pabachatroom.databinding.BubbleRightBinding
 
 class ChatAdapter (
     private var messages: List<ChatMessage>,
-    private val currentUser: String
+    private var currentUser: String
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>(){
     override fun onCreateViewHolder(
         parent: ViewGroup,
